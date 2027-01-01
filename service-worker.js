@@ -4,7 +4,7 @@
    - Sin conexión, o si la red tarda más de 3 s, se sirve la copia guardada.
    - Las peticiones a otros dominios (el servicio del tiempo) no pasan por aquí.
    Si se añaden o renombran archivos, hay que añadirlos a PRECACHE y subir la versión de CACHE. */
-var CACHE = 'ny27-v3';
+var CACHE = 'ny27-v4';
 var ESPERA_RED_MS = 3000;
 
 var PRECACHE = [
